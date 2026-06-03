@@ -1,0 +1,12 @@
+# Uploaded employee photos
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# SQLite output
+*.db
+
+# macOS
+.DS_Store
+
+# MAMP logs
+*.log

@@ -1,0 +1,2 @@
+# Employee photo uploads are stored here.
+# This folder must be writable by Apache (chmod 755 or 775).
